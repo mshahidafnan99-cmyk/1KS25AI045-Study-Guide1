@@ -1,0 +1,25 @@
+before fetching
+GitHub main:id
+origin/main:id
+local main:id
+
+after fetching
+GitHub main:id
+origin/main:id
+local main:id
+
+after pulling
+GitHub main:id
+origin/main:id
+local main:id
+
+Evidence explanation:
+
+Before fetching, GitHub main had the new commit,
+but origin/main and local main had the older commit.
+
+After fetching, origin/main was updated.
+Local main and local files remained unchanged.
+
+After pulling, local main was updated using
+fast-forward, and desk-review.txt appeared locally.
